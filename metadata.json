@@ -1,0 +1,6 @@
+{
+  "name": "WAZAH",
+  "description": "An AI-powered Android chat app using Gemini API, Kotlin, Jetpack Compose, and Clean Architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
